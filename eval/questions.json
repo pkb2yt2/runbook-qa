@@ -1,0 +1,92 @@
+[
+  {
+    "question": "What does ERR-5031 point at?",
+    "doc": "outage.md",
+    "section": "First checks",
+    "kind": "lexical"
+  },
+  {
+    "question": "The edge is returning ERR-5031, where do I start?",
+    "doc": "outage.md",
+    "section": "First checks",
+    "kind": "lexical"
+  },
+  {
+    "question": "How long is PAGE-10 before I call someone?",
+    "doc": "outage.md",
+    "section": "Escalation",
+    "kind": "lexical"
+  },
+  {
+    "question": "When do I post STATUS-NOTE?",
+    "doc": "outage.md",
+    "section": "Comms",
+    "kind": "lexical"
+  },
+  {
+    "question": "Which tag is RELEASE-44?",
+    "doc": "deploy.md",
+    "section": "Before you ship",
+    "kind": "lexical"
+  },
+  {
+    "question": "What is SHIP-WINDOW for?",
+    "doc": "deploy.md",
+    "section": "During the window",
+    "kind": "lexical"
+  },
+  {
+    "question": "How long is HOLD-DAY?",
+    "doc": "deploy.md",
+    "section": "After",
+    "kind": "lexical"
+  },
+  {
+    "question": "When is the error rate DOUBLE-BASE?",
+    "doc": "rollback.md",
+    "section": "When to roll back",
+    "kind": "lexical"
+  },
+  {
+    "question": "What does REDEPLOY-PREV tell me to do?",
+    "doc": "rollback.md",
+    "section": "Steps",
+    "kind": "lexical"
+  },
+  {
+    "question": "Writer died with ERR-2210, what now?",
+    "doc": "disk.md",
+    "section": "Full disk",
+    "kind": "lexical"
+  },
+  {
+    "question": "I see INODE-FULL but df shows free space.",
+    "doc": "disk.md",
+    "section": "Inodes",
+    "kind": "lexical"
+  },
+  {
+    "question": "Is ERR-2210 a full disk or an inode problem?",
+    "doc": "disk.md",
+    "section": "Full disk",
+    "kind": "lexical"
+  },
+  {
+    "question": "Users say the site is just down at the front door.",
+    "doc": "outage.md",
+    "section": "First checks",
+    "kind": "paraphrase"
+  },
+  {
+    "question": "How long should I wait before waking the on-call?",
+    "doc": "outage.md",
+    "section": "Escalation",
+    "kind": "paraphrase"
+  },
+  {
+    "question": "Writes fail even though there are free gigabytes.",
+    "doc": "disk.md",
+    "section": "Inodes",
+    "kind": "paraphrase"
+  }
+]
