@@ -1,0 +1,2 @@
+recursive-include docs *.md *.json *.png *.txt
+include requirements*.txt

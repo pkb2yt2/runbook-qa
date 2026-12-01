@@ -1,0 +1,57 @@
+name: Tests
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  core:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python: ["3.11", "3.13"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+          cache: pip
+      - run: python -m pip install -e ".[dev]"
+      - run: python -m ruff check src tests
+      - run: python -m pytest -q --cov=runbook_qa --cov-fail-under=80
+      - run: python -m build
+      - uses: actions/upload-artifact@v4
+        with:
+          name: package-python-${{ matrix.python }}
+          path: dist/*
+
+  integrations:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+          cache: pip
+      - run: python -m pip install -e ".[dev,browser,tracking]"
+      - run: python -m playwright install --with-deps chrome
+      - uses: actions/cache@v4
+        with:
+          path: data/embedding-model
+          key: minilm-onnx-913d7300ceae3b2d
+      - run: python -m runbook_qa download-embeddings
+      - run: python -m runbook_qa demo --customers 160
+      - name: Browser and optional integration checks
+        shell: bash
+        run: |
+          python -m runbook_qa serve --port 8765 > /tmp/credit-analyst.log 2>&1 &
+          service_pid=$!
+          trap 'kill "$service_pid"' EXIT
+          for attempt in {1..30}; do
+            if curl --fail --silent http://127.0.0.1:8765/health; then break; fi
+            sleep 1
+          done
+          RUNBOOK_BROWSER_URL=http://127.0.0.1:8765 python -m pytest tests/test_browser.py tests/test_embed_optional.py tests/test_tracking.py -q

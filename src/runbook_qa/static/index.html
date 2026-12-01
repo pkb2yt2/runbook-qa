@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>Credit analyst</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="/static/style.css">
+  <script src="/static/app.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="/"><span class="brand-mark" aria-hidden="true">c.</span> Credit analyst</a>
+    <nav aria-label="Workspace">
+      <button id="customersTab" class="nav-button active" aria-pressed="true">Customers</button>
+      <button id="evaluationTab" class="nav-button" aria-pressed="false">Evaluation</button>
+    </nav>
+    <span id="dataBadge" class="badge">Loading data</span>
+  </header>
+  <main>
+    <div id="message" class="message" role="alert" hidden></div>
+    <section id="customerView">
+      <div class="page-heading">
+        <div><p class="eyebrow">Evidence before action</p><h1>Customer workspace</h1>
+          <p class="subtle">Review repayment history, understand the estimate, and find the policy behind the next step.</p>
+        </div>
+        <details class="access"><summary>Access key</summary><form id="keyForm">
+          <label for="apiKey">API key</label><input id="apiKey" type="password" autocomplete="off">
+          <button type="submit" class="secondary">Apply key</button>
+          <p class="small subtle">Needed only when access keys are configured. Kept in this tab until it closes.</p>
+        </form></details>
+      </div>
+      <div class="workspace">
+        <aside class="panel directory">
+          <div class="section-top"><h2>Customers</h2><span id="customerCount" class="small subtle"></span></div>
+          <form id="customerForm">
+            <label for="customerId">Customer ID</label>
+            <div class="input-row"><input id="customerId" placeholder="C00001" maxlength="64" required autocomplete="off"><button type="submit" id="loadCustomer">Load customer</button></div>
+          </form>
+          <div id="customerList" class="customer-list" aria-label="Customer list"></div>
+          <div class="pager"><button id="previousPage" class="secondary" disabled>Previous</button><button id="nextPage" class="secondary">Next</button></div>
+          <p class="small subtle">Use an ID to open a customer outside this page.</p>
+        </aside>
+        <div class="customer-content">
+          <div id="emptyCustomer" class="panel empty">Choose a customer to start the review.</div>
+          <div id="customerDetails" hidden>
+            <div class="panel customer-header">
+              <div><p class="eyebrow">Customer record</p><h2 id="selectedCustomer"></h2><p id="customerMeta" class="subtle small"></p></div>
+              <div class="risk-summary"><span class="small subtle">Estimated next-month default</span><strong id="riskProbability" data-testid="risk-probability"></strong><meter id="riskMeter" min="0" max="1" aria-label="Estimated probability"></meter></div>
+            </div>
+            <div class="two-columns">
+              <section class="panel">
+                <div class="section-top"><h2>Repayment history</h2><span id="currency" class="small subtle"></span></div>
+                <div class="table-scroll"><table><thead><tr><th>Month</th><th>Balance</th><th>Paid</th><th>Delay</th></tr></thead><tbody id="historyRows"></tbody></table></div>
+              </section>
+              <section class="panel">
+                <h2>What changes the estimate</h2>
+                <p class="small subtle">Each row replaces one feature with its training median. These changes are not causal and do not add up.</p>
+                <div class="table-scroll"><table><thead><tr><th>Feature</th><th>Difference</th></tr></thead><tbody id="sensitivityRows"></tbody></table></div>
+              </section>
+            </div>
+            <section class="panel policy-panel">
+              <div class="section-top"><div><p class="eyebrow">Policy desk</p><h2>Find supporting evidence</h2></div><span class="badge neutral">Sample policies</span></div>
+              <p class="small subtle" id="policyContext">Policy dates follow the selected customer's snapshot.</p>
+              <form id="policyForm">
+                <label for="policyQuestion">Policy question</label>
+                <textarea id="policyQuestion" rows="2" maxlength="2000" placeholder="What should I do when a customer reports difficulty paying?" required></textarea>
+                <div class="policy-actions"><button id="findPolicy" type="submit">Find policy</button><span class="small subtle">Answers quote the source. Missing evidence is reported.</span></div>
+              </form>
+              <div id="policyResult" aria-live="polite" hidden><p id="policyStatus" class="small subtle"></p><div id="policyCitations" data-testid="policy-citations"></div></div>
+            </section>
+            <details class="panel features"><summary>All features and lineage</summary>
+              <p id="lineage" class="small subtle"></p>
+              <div class="table-scroll"><table><thead><tr><th>Feature</th><th>Value</th><th>Definition</th></tr></thead><tbody id="featureRows"></tbody></table></div>
+            </details>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="evaluationView" hidden>
+      <div class="page-heading"><div><p class="eyebrow">Measure, then compare</p><h1>Measured results</h1><p id="evaluationSource" class="subtle"></p></div></div>
+      <div id="modelMetrics" class="metric-grid"></div>
+      <div class="two-columns">
+        <section class="panel"><h2>Model comparison</h2><p class="small subtle">The model with the lower validation log loss is selected. Test results are reported afterwards.</p>
+          <div class="table-scroll"><table><thead><tr><th>Candidate</th><th>Validation log loss</th><th>Selected</th></tr></thead><tbody id="modelComparison"></tbody></table></div><p id="splitSummary" class="small subtle"></p>
+        </section>
+        <section class="panel"><h2>Probability calibration</h2><p class="small subtle">Predicted probability beside the observed default rate in each populated test bin.</p>
+          <div class="table-scroll calibration"><table><thead><tr><th>Predicted</th><th>Observed</th><th>Customers</th></tr></thead><tbody id="calibrationRows"></tbody></table></div>
+        </section>
+      </div>
+      <section class="panel"><h2>Policy retrieval</h2><p id="retrievalNote" class="small subtle"></p>
+        <div class="table-scroll"><table><thead><tr><th>Method</th><th>Recall @ 3</th><th>MRR</th><th>Unanswerable refused</th><th>Mean latency</th></tr></thead><tbody id="retrievalRows"></tbody></table></div>
+        <details><summary>Questions that need work</summary><div id="retrievalMisses"></div></details>
+      </section>
+      <section class="panel"><h2>Data checks</h2><p id="driftSummary" class="subtle"></p><p class="small subtle">These checks compare the current cohort with training data. A flagged shift is a reason to investigate, not proof that the model has degraded.</p></section>
+    </section>
+    <footer><p id="datasetNote">Local credit-risk demonstration.</p><p>Sample policies are fictional. Scores support an analyst's review; they do not make lending decisions.</p></footer>
+  </main>
+</body>
+</html>

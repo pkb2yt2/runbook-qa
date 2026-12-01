@@ -1,0 +1,145 @@
+{
+  "repayment-v1.md": {
+    "policy_id": "late-payment",
+    "version": "1",
+    "product": "general",
+    "roles": [
+      "analyst",
+      "admin"
+    ],
+    "effective_from": "2000-01-01",
+    "effective_to": "2024-12-31",
+    "source": "Fictional demonstration policy"
+  },
+  "repayment-v2.md": {
+    "policy_id": "late-payment",
+    "version": "2",
+    "product": "general",
+    "roles": [
+      "analyst",
+      "admin"
+    ],
+    "effective_from": "2025-01-01",
+    "source": "Fictional demonstration policy"
+  },
+  "hardship.md": {
+    "policy_id": "hardship",
+    "version": "1",
+    "product": "general",
+    "roles": [
+      "analyst",
+      "admin"
+    ],
+    "effective_from": "2000-01-01",
+    "source": "Fictional demonstration policy"
+  },
+  "data-quality.md": {
+    "policy_id": "data-quality",
+    "version": "1",
+    "product": "general",
+    "roles": [
+      "analyst",
+      "admin"
+    ],
+    "effective_from": "2000-01-01",
+    "source": "Fictional demonstration policy"
+  },
+  "model-use.md": {
+    "policy_id": "model-use",
+    "version": "1",
+    "product": "general",
+    "roles": [
+      "analyst",
+      "admin"
+    ],
+    "effective_from": "2000-01-01",
+    "source": "Fictional demonstration policy"
+  },
+  "collections.md": {
+    "policy_id": "collections",
+    "version": "1",
+    "product": "general",
+    "roles": [
+      "analyst",
+      "admin"
+    ],
+    "effective_from": "2000-01-01",
+    "source": "Fictional demonstration policy"
+  },
+  "identity.md": {
+    "policy_id": "identity",
+    "version": "1",
+    "product": "general",
+    "roles": [
+      "analyst",
+      "admin"
+    ],
+    "effective_from": "2000-01-01",
+    "source": "Fictional demonstration policy"
+  },
+  "disputes.md": {
+    "policy_id": "disputes",
+    "version": "1",
+    "product": "general",
+    "roles": [
+      "analyst",
+      "admin"
+    ],
+    "effective_from": "2000-01-01",
+    "source": "Fictional demonstration policy"
+  },
+  "access.md": {
+    "policy_id": "access",
+    "version": "1",
+    "product": "general",
+    "roles": [
+      "analyst",
+      "admin"
+    ],
+    "effective_from": "2000-01-01",
+    "source": "Fictional demonstration policy"
+  },
+  "admin-overrides.md": {
+    "policy_id": "admin-overrides",
+    "version": "1",
+    "product": "general",
+    "roles": [
+      "admin"
+    ],
+    "effective_from": "2000-01-01",
+    "source": "Fictional demonstration policy"
+  },
+  "personal-loan.md": {
+    "policy_id": "personal-loan",
+    "version": "1",
+    "product": "personal_loan",
+    "roles": [
+      "analyst",
+      "admin"
+    ],
+    "effective_from": "2000-01-01",
+    "source": "Fictional demonstration policy"
+  },
+  "relationships.md": {
+    "policy_id": "relationships",
+    "version": "1",
+    "product": "general",
+    "roles": [
+      "analyst",
+      "admin"
+    ],
+    "effective_from": "2000-01-01",
+    "source": "Fictional demonstration policy"
+  },
+  "balances.md": {
+    "policy_id": "balances",
+    "version": "1",
+    "product": "general",
+    "roles": [
+      "analyst",
+      "admin"
+    ],
+    "effective_from": "2000-01-01",
+    "source": "Fictional demonstration policy"
+  }
+}

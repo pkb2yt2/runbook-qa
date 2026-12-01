@@ -1,0 +1,60 @@
+{
+  "date": "2026-12-01",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "python": "3.13.7",
+  "test_result": {
+    "passed": 93,
+    "skipped": 0,
+    "warnings": 0,
+    "seconds": 102.87
+  },
+  "python_statement_coverage": {
+    "covered_lines": 1242,
+    "num_statements": 1441,
+    "percent_covered": 86.19014573213046,
+    "percent_covered_display": "86",
+    "missing_lines": 199,
+    "excluded_lines": 6,
+    "percent_statements_covered": 86.19014573213046,
+    "percent_statements_covered_display": "86"
+  },
+  "optional_integrations_exercised": [
+    "Chrome desktop and mobile browser flows",
+    "real cached MiniLM ONNX embeddings",
+    "local SQLite MLflow metrics and artifact export"
+  ],
+  "post_suite_browser_check": {
+    "reason": "UTF-8 UI text correction",
+    "passed": 3,
+    "seconds": 6.95
+  },
+  "package_smoke": "Built wheel installed into a separate target; demo, static assets, customer API and policy lookup passed from a temporary working directory outside the source tree.",
+  "dependency_check": "No broken requirements found.",
+  "lint": "ruff check src tests: all checks passed",
+  "limitations": [
+    "Docker unavailable; image not executed",
+    "CI workflow configured but not run on GitHub in this session",
+    "Python 3.11 compatibility configured in CI, not locally executed"
+  ],
+  "versions": {
+    "fastapi": "0.141.1",
+    "chromadb": "1.5.9",
+    "numpy": "2.5.3",
+    "pandas": "3.1.2",
+    "scikit-learn": "1.9.1",
+    "pytest": "9.1.1",
+    "playwright": "1.65.2",
+    "mlflow-skinny": "3.18.0",
+    "sqlalchemy": "2.0.58",
+    "ruff": "0.17.6"
+  },
+  "public_data_batch_scoring": {
+    "customers": 30000,
+    "output": "data/uci/scores-verified.csv"
+  },
+  "public_data_mlflow_export": {
+    "mlflow_run_id": "4ed0cd63cd2d429fb354687c29e7c22b",
+    "status": "FINISHED",
+    "backend": "local SQLite"
+  }
+}

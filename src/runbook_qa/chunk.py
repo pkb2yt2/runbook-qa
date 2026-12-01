@@ -3,8 +3,9 @@
 from __future__ import annotations
 
 import hashlib
+import json
 import re
-from dataclasses import dataclass
+from dataclasses import dataclass, field, replace
 from pathlib import Path
 
 HEADING = re.compile(r"^(#{1,3})[ \t]+(.+?)\s*$")
@@ -17,10 +18,14 @@ class Chunk:
     doc: str
     section: str
     text: str
+    policy: dict = field(default_factory=dict)
 
     @property
     def digest(self) -> str:
-        return hashlib.sha256(self.text.encode("utf-8")).hexdigest()
+        identity = self.text
+        if self.policy:
+            identity += "\n" + self.doc + "\n" + json.dumps(self.policy, sort_keys=True)
+        return hashlib.sha256(identity.encode("utf-8")).hexdigest()
 
 
 def chunk_markdown(
@@ -53,9 +58,13 @@ def load_dir(
     chunks: list[Chunk] = []
     if not folder.is_dir():
         raise FileNotFoundError(folder)
+    from runbook_qa.policy_catalog import read_catalog
+
+    catalog = read_catalog(folder)
     for path in sorted(folder.glob("*.md")):
         raw = path.read_text(encoding="utf-8")
-        chunks.extend(chunk_markdown(raw, path.name, window=window, overlap=overlap))
+        pieces = chunk_markdown(raw, path.name, window=window, overlap=overlap)
+        chunks.extend(replace(piece, policy=catalog.get(path.name, {})) for piece in pieces)
     return chunks
 
 

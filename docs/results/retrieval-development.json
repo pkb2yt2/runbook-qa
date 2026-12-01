@@ -1,0 +1,90 @@
+{
+  "0.35": {
+    "vector": {
+      "answerable": 8,
+      "unanswerable": 4,
+      "recall_at_3": 0.25,
+      "mrr": 0.25,
+      "answerable_refusal_rate": 0.75,
+      "unanswerable_refusal_rate": 1.0,
+      "quote_support_rate": 1.0,
+      "mean_latency_ms": 48.722500000000004
+    },
+    "hybrid": {
+      "answerable": 8,
+      "unanswerable": 4,
+      "recall_at_3": 0.875,
+      "mrr": 0.8125,
+      "answerable_refusal_rate": 0.125,
+      "unanswerable_refusal_rate": 0.75,
+      "quote_support_rate": 1.0,
+      "mean_latency_ms": 147.02166666666668
+    }
+  },
+  "0.45": {
+    "vector": {
+      "answerable": 8,
+      "unanswerable": 4,
+      "recall_at_3": 0.625,
+      "mrr": 0.625,
+      "answerable_refusal_rate": 0.375,
+      "unanswerable_refusal_rate": 1.0,
+      "quote_support_rate": 1.0,
+      "mean_latency_ms": 340.2108333333333
+    },
+    "hybrid": {
+      "answerable": 8,
+      "unanswerable": 4,
+      "recall_at_3": 0.875,
+      "mrr": 0.8125,
+      "answerable_refusal_rate": 0.125,
+      "unanswerable_refusal_rate": 0.75,
+      "quote_support_rate": 1.0,
+      "mean_latency_ms": 371.35249999999996
+    }
+  },
+  "0.55": {
+    "vector": {
+      "answerable": 8,
+      "unanswerable": 4,
+      "recall_at_3": 1.0,
+      "mrr": 0.9166666666666666,
+      "answerable_refusal_rate": 0.0,
+      "unanswerable_refusal_rate": 1.0,
+      "quote_support_rate": 1.0,
+      "mean_latency_ms": 339.56166666666667
+    },
+    "hybrid": {
+      "answerable": 8,
+      "unanswerable": 4,
+      "recall_at_3": 1.0,
+      "mrr": 0.9375,
+      "answerable_refusal_rate": 0.0,
+      "unanswerable_refusal_rate": 0.75,
+      "quote_support_rate": 1.0,
+      "mean_latency_ms": 318.71166666666664
+    }
+  },
+  "0.6": {
+    "vector": {
+      "answerable": 8,
+      "unanswerable": 4,
+      "recall_at_3": 1.0,
+      "mrr": 0.9166666666666666,
+      "answerable_refusal_rate": 0.0,
+      "unanswerable_refusal_rate": 1.0,
+      "quote_support_rate": 1.0,
+      "mean_latency_ms": 296.56416666666667
+    },
+    "hybrid": {
+      "answerable": 8,
+      "unanswerable": 4,
+      "recall_at_3": 1.0,
+      "mrr": 0.9375,
+      "answerable_refusal_rate": 0.0,
+      "unanswerable_refusal_rate": 0.75,
+      "quote_support_rate": 1.0,
+      "mean_latency_ms": 319.90000000000003
+    }
+  }
+}

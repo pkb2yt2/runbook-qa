@@ -65,6 +65,12 @@ def answer_question(index: Index, model: Model, question: str, limit: int = 4) -
         best.section,
         best.score,
     )
+    if model is None:
+        return Answer(
+            answer="\n\n".join(hit.text.split("\n", 1)[-1] for hit in hits),
+            refused=False,
+            citations=[Citation(doc=h.doc, section=h.section, score=h.score) for h in hits],
+        )
     prompt = build_prompt(question, hits)
     try:
         text = model.complete(prompt).strip()
@@ -74,9 +80,7 @@ def answer_question(index: Index, model: Model, question: str, limit: int = 4) -
         raise ModelError("model call failed") from exc
     if not text:
         raise ModelError("empty model response")
-    citations = [
-        Citation(doc=hit.doc, section=hit.section, score=hit.score) for hit in hits
-    ]
+    citations = [Citation(doc=hit.doc, section=hit.section, score=hit.score) for hit in hits]
     return Answer(answer=text, refused=False, citations=citations)
 
 

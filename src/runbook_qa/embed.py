@@ -58,3 +58,42 @@ def _hash_vec(text: str, dim: int) -> list[float]:
     if length < 1e-9:
         return vec
     return [x / length for x in vec]
+
+
+class LexicalEmbedder:
+    """Explicit keyword-only mode. It makes no semantic-search claim."""
+
+    name = "lexical-only-v1"
+
+    def embed(self, texts):
+        return [[0.0, 0.0, 0.0] for _ in texts]
+
+
+class OnnxMiniLMEmbedder:
+    """MiniLM on CPU through Chroma's ONNX runtime, with an explicit cache."""
+
+    def __init__(self, cache, allow_download=False):
+        from pathlib import Path
+
+        from chromadb.utils.embedding_functions.onnx_mini_lm_l6_v2 import ONNXMiniLM_L6_V2
+
+        self._encoder = ONNXMiniLM_L6_V2(preferred_providers=["CPUExecutionProvider"])
+        self._encoder.DOWNLOAD_PATH = Path(cache)
+        required = (
+            "config.json",
+            "model.onnx",
+            "special_tokens_map.json",
+            "tokenizer_config.json",
+            "tokenizer.json",
+            "vocab.txt",
+        )
+        extracted = Path(cache) / self._encoder.EXTRACTED_FOLDER_NAME
+        if not allow_download and not all((extracted / file).is_file() for file in required):
+            raise ValueError("MiniLM is not cached. Run download-embeddings --cache " + str(cache))
+        self.name = "all-MiniLM-L6-v2-onnx:" + self._encoder._MODEL_SHA256
+
+    def embed(self, texts):
+        if not texts:
+            return []
+        result = self._encoder(texts)
+        return [[float(x) for x in row] for row in result]

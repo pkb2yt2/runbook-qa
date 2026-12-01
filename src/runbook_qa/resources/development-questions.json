@@ -1,0 +1,98 @@
+[
+  {
+    "question": "A client needs a temporary break from making repayments.",
+    "doc": "hardship.md",
+    "section": "Financial hardship",
+    "kind": "development",
+    "as_of": "2025-06-30",
+    "product": "credit_card"
+  },
+  {
+    "question": "A bank transfer arrived but our account ledger has not caught up.",
+    "doc": "repayment-v2.md",
+    "section": "Payment posting",
+    "kind": "development",
+    "as_of": "2025-06-30",
+    "product": "credit_card"
+  },
+  {
+    "question": "We do not have the statement for one month of the account history.",
+    "doc": "data-quality.md",
+    "section": "Missing statements",
+    "kind": "development",
+    "as_of": "2025-06-30",
+    "product": "credit_card"
+  },
+  {
+    "question": "Does a predicted default likelihood automatically reject a borrower?",
+    "doc": "model-use.md",
+    "section": "Interpreting a risk estimate",
+    "kind": "development",
+    "as_of": "2025-06-30",
+    "product": "credit_card"
+  },
+  {
+    "question": "The customer wants to receive reminders through a different channel.",
+    "doc": "collections.md",
+    "section": "Contact preferences",
+    "kind": "development",
+    "as_of": "2025-06-30",
+    "product": "credit_card"
+  },
+  {
+    "question": "The customer thinks an amount on their statement is incorrect.",
+    "doc": "disputes.md",
+    "section": "Disputed balance",
+    "kind": "development",
+    "as_of": "2025-06-30",
+    "product": "credit_card"
+  },
+  {
+    "question": "The exact same payment receipt is present in two postings.",
+    "doc": "disputes.md",
+    "section": "Duplicate payment",
+    "kind": "development",
+    "as_of": "2025-06-30",
+    "product": "credit_card"
+  },
+  {
+    "question": "A balance has a minus sign because we owe money back to the customer.",
+    "doc": "balances.md",
+    "section": "Credit balance",
+    "kind": "development",
+    "as_of": "2025-06-30",
+    "product": "credit_card"
+  },
+  {
+    "question": "How many moons does Saturn have?",
+    "doc": null,
+    "section": null,
+    "kind": "development-negative",
+    "as_of": "2025-06-30",
+    "product": "credit_card"
+  },
+  {
+    "question": "Give me a recipe for chocolate cake.",
+    "doc": null,
+    "section": null,
+    "kind": "development-negative",
+    "as_of": "2025-06-30",
+    "product": "credit_card"
+  },
+  {
+    "question": "Which laptop has the best battery life?",
+    "doc": null,
+    "section": null,
+    "kind": "development-negative",
+    "as_of": "2025-06-30",
+    "product": "credit_card"
+  },
+  {
+    "question": "What was yesterday's cricket score?",
+    "doc": null,
+    "section": null,
+    "kind": "development-negative",
+    "as_of": "2025-06-30",
+    "product": "credit_card"
+  }
+]

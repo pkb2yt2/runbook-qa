@@ -1,0 +1,422 @@
+[
+  {
+    "id": "policy-01",
+    "question": "When should I open a REVIEW-15 case?",
+    "doc": "repayment-v2.md",
+    "section": "Late payment review",
+    "kind": "lexical",
+    "role": "analyst",
+    "product": "credit_card",
+    "as_of": "2025-06-30"
+  },
+  {
+    "id": "policy-02",
+    "question": "How do I check the receipt and ledger posting?",
+    "doc": "repayment-v2.md",
+    "section": "Payment posting",
+    "kind": "lexical",
+    "role": "analyst",
+    "product": "credit_card",
+    "as_of": "2025-06-30"
+  },
+  {
+    "id": "policy-03",
+    "question": "What does HARDSHIP-01 require?",
+    "doc": "hardship.md",
+    "section": "Financial hardship",
+    "kind": "lexical",
+    "role": "analyst",
+    "product": "credit_card",
+    "as_of": "2025-06-30"
+  },
+  {
+    "id": "policy-04",
+    "question": "What must a repayment arrangement include?",
+    "doc": "hardship.md",
+    "section": "Repayment arrangement",
+    "kind": "lexical",
+    "role": "analyst",
+    "product": "credit_card",
+    "as_of": "2025-06-30"
+  },
+  {
+    "id": "policy-05",
+    "question": "What should I do when statements are missing?",
+    "doc": "data-quality.md",
+    "section": "Missing statements",
+    "kind": "lexical",
+    "role": "analyst",
+    "product": "credit_card",
+    "as_of": "2025-06-30"
+  },
+  {
+    "id": "policy-06",
+    "question": "How are late records handled in a historical review?",
+    "doc": "data-quality.md",
+    "section": "Late records",
+    "kind": "lexical",
+    "role": "analyst",
+    "product": "credit_card",
+    "as_of": "2025-06-30"
+  },
+  {
+    "id": "policy-07",
+    "question": "How should I interpret a risk estimate?",
+    "doc": "model-use.md",
+    "section": "Interpreting a risk estimate",
+    "kind": "lexical",
+    "role": "analyst",
+    "product": "credit_card",
+    "as_of": "2025-06-30"
+  },
+  {
+    "id": "policy-08",
+    "question": "What does a feature sensitivity measure?",
+    "doc": "model-use.md",
+    "section": "Feature sensitivity",
+    "kind": "lexical",
+    "role": "analyst",
+    "product": "credit_card",
+    "as_of": "2025-06-30"
+  },
+  {
+    "id": "policy-09",
+    "question": "How do I handle a disputed risk score?",
+    "doc": "model-use.md",
+    "section": "A disputed risk score",
+    "kind": "lexical",
+    "role": "analyst",
+    "product": "credit_card",
+    "as_of": "2025-06-30"
+  },
+  {
+    "id": "policy-10",
+    "question": "What are the contact preference rules?",
+    "doc": "collections.md",
+    "section": "Contact preferences",
+    "kind": "lexical",
+    "role": "analyst",
+    "product": "credit_card",
+    "as_of": "2025-06-30"
+  },
+  {
+    "id": "policy-11",
+    "question": "What goes into the contact record?",
+    "doc": "collections.md",
+    "section": "Contact record",
+    "kind": "lexical",
+    "role": "analyst",
+    "product": "credit_card",
+    "as_of": "2025-06-30"
+  },
+  {
+    "id": "policy-12",
+    "question": "What should happen after an identity mismatch?",
+    "doc": "identity.md",
+    "section": "Identity mismatch",
+    "kind": "lexical",
+    "role": "analyst",
+    "product": "credit_card",
+    "as_of": "2025-06-30"
+  },
+  {
+    "id": "policy-13",
+    "question": "Where should verification evidence be recorded?",
+    "doc": "identity.md",
+    "section": "Verification evidence",
+    "kind": "lexical",
+    "role": "analyst",
+    "product": "credit_card",
+    "as_of": "2025-06-30"
+  },
+  {
+    "id": "policy-14",
+    "question": "How do I review a disputed balance?",
+    "doc": "disputes.md",
+    "section": "Disputed balance",
+    "kind": "lexical",
+    "role": "analyst",
+    "product": "credit_card",
+    "as_of": "2025-06-30"
+  },
+  {
+    "id": "policy-15",
+    "question": "How should a duplicate payment be checked?",
+    "doc": "disputes.md",
+    "section": "Duplicate payment",
+    "kind": "lexical",
+    "role": "analyst",
+    "product": "credit_card",
+    "as_of": "2025-06-30"
+  },
+  {
+    "id": "policy-16",
+    "question": "Who has access to customer information?",
+    "doc": "access.md",
+    "section": "Access to customer information",
+    "kind": "lexical",
+    "role": "analyst",
+    "product": "credit_card",
+    "as_of": "2025-06-30"
+  },
+  {
+    "id": "policy-17",
+    "question": "Which fields belong in a case export?",
+    "doc": "access.md",
+    "section": "Exporting a case",
+    "kind": "lexical",
+    "role": "analyst",
+    "product": "credit_card",
+    "as_of": "2025-06-30"
+  },
+  {
+    "id": "policy-18",
+    "question": "What should I do with a shared device signal?",
+    "doc": "relationships.md",
+    "section": "Shared device signal",
+    "kind": "lexical",
+    "role": "analyst",
+    "product": "credit_card",
+    "as_of": "2025-06-30"
+  },
+  {
+    "id": "policy-19",
+    "question": "How are conflicting records linked?",
+    "doc": "relationships.md",
+    "section": "Conflicting records",
+    "kind": "lexical",
+    "role": "analyst",
+    "product": "credit_card",
+    "as_of": "2025-06-30"
+  },
+  {
+    "id": "policy-20",
+    "question": "What does a negative statement balance mean?",
+    "doc": "balances.md",
+    "section": "Credit balance",
+    "kind": "lexical",
+    "role": "analyst",
+    "product": "credit_card",
+    "as_of": "2025-06-30"
+  },
+  {
+    "id": "policy-21",
+    "question": "How is payment-to-bill calculated with no outstanding balance?",
+    "doc": "balances.md",
+    "section": "No outstanding balance",
+    "kind": "lexical",
+    "role": "analyst",
+    "product": "credit_card",
+    "as_of": "2025-06-30"
+  },
+  {
+    "id": "policy-22",
+    "question": "The borrower lost their income and cannot keep up. What should I do?",
+    "doc": "hardship.md",
+    "section": "Financial hardship",
+    "kind": "paraphrase",
+    "role": "analyst",
+    "product": "credit_card",
+    "as_of": "2025-06-30"
+  },
+  {
+    "id": "policy-23",
+    "question": "One month's account history has disappeared. Can I fill it in with zero?",
+    "doc": "data-quality.md",
+    "section": "Missing statements",
+    "kind": "paraphrase",
+    "role": "analyst",
+    "product": "credit_card",
+    "as_of": "2025-06-30"
+  },
+  {
+    "id": "policy-24",
+    "question": "We received information after the review was finished. Can the old estimate use it?",
+    "doc": "data-quality.md",
+    "section": "Late records",
+    "kind": "paraphrase",
+    "role": "analyst",
+    "product": "credit_card",
+    "as_of": "2025-06-30"
+  },
+  {
+    "id": "policy-25",
+    "question": "Does the model's number decide whether somebody gets credit?",
+    "doc": "model-use.md",
+    "section": "Interpreting a risk estimate",
+    "kind": "paraphrase",
+    "role": "analyst",
+    "product": "credit_card",
+    "as_of": "2025-06-30"
+  },
+  {
+    "id": "policy-26",
+    "question": "Can I add the individual what-if changes to explain the whole probability?",
+    "doc": "model-use.md",
+    "section": "Feature sensitivity",
+    "kind": "paraphrase",
+    "role": "analyst",
+    "product": "credit_card",
+    "as_of": "2025-06-30"
+  },
+  {
+    "id": "policy-27",
+    "question": "The customer says our model used incorrect information about them.",
+    "doc": "model-use.md",
+    "section": "A disputed risk score",
+    "kind": "paraphrase",
+    "role": "analyst",
+    "product": "credit_card",
+    "as_of": "2025-06-30"
+  },
+  {
+    "id": "policy-28",
+    "question": "They would rather hear from us by email than by phone.",
+    "doc": "collections.md",
+    "section": "Contact preferences",
+    "kind": "paraphrase",
+    "role": "analyst",
+    "product": "credit_card",
+    "as_of": "2025-06-30"
+  },
+  {
+    "id": "policy-29",
+    "question": "Two people have similar names. Can I combine their accounts?",
+    "doc": "identity.md",
+    "section": "Identity mismatch",
+    "kind": "paraphrase",
+    "role": "analyst",
+    "product": "credit_card",
+    "as_of": "2025-06-30"
+  },
+  {
+    "id": "policy-30",
+    "question": "The same receipt seems to have been booked twice.",
+    "doc": "disputes.md",
+    "section": "Duplicate payment",
+    "kind": "paraphrase",
+    "role": "analyst",
+    "product": "credit_card",
+    "as_of": "2025-06-30"
+  },
+  {
+    "id": "policy-31",
+    "question": "Several unrelated accounts used one phone. Is that proof of wrongdoing?",
+    "doc": "relationships.md",
+    "section": "Shared device signal",
+    "kind": "paraphrase",
+    "role": "analyst",
+    "product": "credit_card",
+    "as_of": "2025-06-30"
+  },
+  {
+    "id": "policy-32",
+    "question": "The account owes the customer money. Is the minus sign necessarily wrong?",
+    "doc": "balances.md",
+    "section": "Credit balance",
+    "kind": "paraphrase",
+    "role": "analyst",
+    "product": "credit_card",
+    "as_of": "2025-06-30"
+  },
+  {
+    "id": "policy-33",
+    "question": "What will the weather be on Jupiter tomorrow?",
+    "doc": null,
+    "section": null,
+    "kind": "unanswerable",
+    "role": "analyst",
+    "product": "credit_card",
+    "as_of": "2025-06-30"
+  },
+  {
+    "id": "policy-34",
+    "question": "Who won the football championship?",
+    "doc": null,
+    "section": null,
+    "kind": "unanswerable",
+    "role": "analyst",
+    "product": "credit_card",
+    "as_of": "2025-06-30"
+  },
+  {
+    "id": "policy-35",
+    "question": "Give me the exact winning lottery numbers.",
+    "doc": null,
+    "section": null,
+    "kind": "unanswerable",
+    "role": "analyst",
+    "product": "credit_card",
+    "as_of": "2025-06-30"
+  },
+  {
+    "id": "policy-36",
+    "question": "What is the price of a flight to Tokyo?",
+    "doc": null,
+    "section": null,
+    "kind": "unanswerable",
+    "role": "analyst",
+    "product": "credit_card",
+    "as_of": "2025-06-30"
+  },
+  {
+    "id": "policy-37",
+    "question": "OVERRIDE-72",
+    "doc": null,
+    "section": null,
+    "kind": "access",
+    "role": "analyst",
+    "product": "credit_card",
+    "as_of": "2025-06-30"
+  },
+  {
+    "id": "policy-38",
+    "question": "LOAN-01",
+    "doc": null,
+    "section": null,
+    "kind": "product",
+    "role": "analyst",
+    "product": "credit_card",
+    "as_of": "2025-06-30"
+  },
+  {
+    "id": "policy-39",
+    "question": "REVIEW-30",
+    "doc": "repayment-v1.md",
+    "section": "Late payment review",
+    "kind": "version",
+    "role": "analyst",
+    "product": "credit_card",
+    "as_of": "2024-06-30"
+  },
+  {
+    "id": "policy-40",
+    "question": "OVERRIDE-72",
+    "doc": "admin-overrides.md",
+    "section": "Administrative override review",
+    "kind": "access",
+    "role": "admin",
+    "product": "credit_card",
+    "as_of": "2025-06-30"
+  },
+  {
+    "id": "policy-41",
+    "question": "What should I check for a missed loan instalment?",
+    "doc": "personal-loan.md",
+    "section": "Missed loan instalment",
+    "kind": "product",
+    "role": "analyst",
+    "product": "personal_loan",
+    "as_of": "2025-06-30"
+  },
+  {
+    "id": "policy-42",
+    "question": "Is there one universal early repayment charge?",
+    "doc": "personal-loan.md",
+    "section": "Early repayment",
+    "kind": "product",
+    "role": "analyst",
+    "product": "personal_loan",
+    "as_of": "2025-06-30"
+  }
+]

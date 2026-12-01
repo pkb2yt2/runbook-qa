@@ -1,0 +1,332 @@
+{
+  "candidates": {
+    "calibrated_tree": {
+      "validation": {
+        "average_precision": 0.5523159900875262,
+        "brier_score": 0.13460986511071893,
+        "calibration": [
+          {
+            "count": 1763,
+            "lower": 0.0,
+            "observed": 0.06806579693703914,
+            "predicted": 0.0652125807705625,
+            "upper": 0.1
+          },
+          {
+            "count": 2184,
+            "lower": 0.1,
+            "observed": 0.14423076923076922,
+            "predicted": 0.14540622861612645,
+            "upper": 0.2
+          },
+          {
+            "count": 749,
+            "lower": 0.2,
+            "observed": 0.2389853137516689,
+            "predicted": 0.24306653568191108,
+            "upper": 0.3
+          },
+          {
+            "count": 392,
+            "lower": 0.3,
+            "observed": 0.35459183673469385,
+            "predicted": 0.3529339147489936,
+            "upper": 0.4
+          },
+          {
+            "count": 215,
+            "lower": 0.4,
+            "observed": 0.4883720930232558,
+            "predicted": 0.4433591634184471,
+            "upper": 0.5
+          },
+          {
+            "count": 166,
+            "lower": 0.5,
+            "observed": 0.5662650602409639,
+            "predicted": 0.543904063559682,
+            "upper": 0.6
+          },
+          {
+            "count": 256,
+            "lower": 0.6,
+            "observed": 0.65234375,
+            "predicted": 0.6545527128474531,
+            "upper": 0.7
+          },
+          {
+            "count": 249,
+            "lower": 0.7,
+            "observed": 0.7469879518072289,
+            "predicted": 0.7457100737641894,
+            "upper": 0.8
+          },
+          {
+            "count": 26,
+            "lower": 0.8,
+            "observed": 0.8461538461538461,
+            "predicted": 0.8252953005497716,
+            "upper": 0.9
+          }
+        ],
+        "confusion_matrix_at_0_5": [
+          [
+            4445,
+            228
+          ],
+          [
+            858,
+            469
+          ]
+        ],
+        "default_rate": 0.22116666666666668,
+        "log_loss": 0.4289630730124917,
+        "roc_auc": 0.7805594388453221,
+        "rows": 6000
+      }
+    },
+    "logistic": {
+      "validation": {
+        "average_precision": 0.5167197066547667,
+        "brier_score": 0.13910003113932562,
+        "calibration": [
+          {
+            "count": 1262,
+            "lower": 0.0,
+            "observed": 0.0919175911251981,
+            "predicted": 0.07856865427665558,
+            "upper": 0.1
+          },
+          {
+            "count": 2882,
+            "lower": 0.1,
+            "observed": 0.13601665510062458,
+            "predicted": 0.132283802307415,
+            "upper": 0.2
+          },
+          {
+            "count": 515,
+            "lower": 0.2,
+            "observed": 0.22330097087378642,
+            "predicted": 0.24756378873021656,
+            "upper": 0.3
+          },
+          {
+            "count": 344,
+            "lower": 0.3,
+            "observed": 0.29651162790697677,
+            "predicted": 0.35119933814760235,
+            "upper": 0.4
+          },
+          {
+            "count": 304,
+            "lower": 0.4,
+            "observed": 0.4440789473684211,
+            "predicted": 0.4454322527945358,
+            "upper": 0.5
+          },
+          {
+            "count": 283,
+            "lower": 0.5,
+            "observed": 0.6148409893992933,
+            "predicted": 0.546356420546802,
+            "upper": 0.6
+          },
+          {
+            "count": 220,
+            "lower": 0.6,
+            "observed": 0.7363636363636363,
+            "predicted": 0.6479026252730405,
+            "upper": 0.7
+          },
+          {
+            "count": 127,
+            "lower": 0.7,
+            "observed": 0.7007874015748031,
+            "predicted": 0.7404821078222686,
+            "upper": 0.8
+          },
+          {
+            "count": 39,
+            "lower": 0.8,
+            "observed": 0.7692307692307693,
+            "predicted": 0.8484166649786063,
+            "upper": 0.9
+          },
+          {
+            "count": 24,
+            "lower": 0.9,
+            "observed": 0.5,
+            "predicted": 0.9633863460153368,
+            "upper": 1.0
+          }
+        ],
+        "confusion_matrix_at_0_5": [
+          [
+            4447,
+            226
+          ],
+          [
+            860,
+            467
+          ]
+        ],
+        "default_rate": 0.22116666666666668,
+        "log_loss": 0.4464393498758846,
+        "roc_auc": 0.7578564251239827,
+        "rows": 6000
+      }
+    }
+  },
+  "created_at": "2026-12-01T04:09:04.848665+00:00",
+  "dataset": {
+    "citation": "Yeh, I. (2009). Default of Credit Card Clients. UCI Machine Learning Repository. doi:10.24432/C55S3H",
+    "currency": "TWD",
+    "customers": 30000,
+    "feature_version": "repayment-v1",
+    "file_sha256": "56c885f84457f6680f8438f02bfcdac9579323d8a94465ee5f26e32baa727602",
+    "fingerprint": "904c312800eec182918b28828d0113b40013f495e944c9158fa9a3a32a302475",
+    "labels": 30000,
+    "license": "CC BY 4.0",
+    "limitations": "One Taiwanese cohort from 2005. Availability dates are assumed equal to month ends because ingestion timestamps are unavailable. Customer holdout is not temporal validation. Not representative of current Indian lending.",
+    "payments": 180000,
+    "source": "UCI Default of Credit Card Clients",
+    "source_url": "https://archive.ics.uci.edu/dataset/350/default+of+credit+card+clients",
+    "synthetic": false,
+    "target": "Default payment in the following month."
+  },
+  "explanation_method": "One-feature-at-a-time sensitivity to the training median; not causal or additive.",
+  "feature_names": [
+    "credit_limit",
+    "months_observed",
+    "latest_bill",
+    "mean_bill",
+    "latest_payment",
+    "mean_payment",
+    "utilization",
+    "mean_utilization",
+    "payment_to_bill",
+    "late_fraction",
+    "latest_delay",
+    "max_delay",
+    "mean_delay",
+    "recent_late_count",
+    "bill_change",
+    "zero_payment_fraction"
+  ],
+  "feature_version": "repayment-v1",
+  "model_sha256": "81990b0a684e86e022f6fe737be84c9fa14181914c7d14f1f104f57671d7146f",
+  "parameters": {
+    "calibrated_tree": {
+      "calibration": "sigmoid",
+      "folds": 3,
+      "l2_regularization": 1,
+      "max_iter": 100,
+      "max_leaf_nodes": 7,
+      "min_samples_leaf": 15
+    },
+    "logistic": {
+      "C": 0.5,
+      "max_iter": 2000
+    }
+  },
+  "run_id": "20261201T040904-3dfe72909c92",
+  "seed": 42,
+  "selected_model": "calibrated_tree",
+  "selection_metric": "validation log loss (lower is better)",
+  "test": {
+    "average_precision": 0.5613824877485054,
+    "brier_score": 0.13422155417611145,
+    "calibration": [
+      {
+        "count": 1773,
+        "lower": 0.0,
+        "observed": 0.06655386350817823,
+        "predicted": 0.06513351460436205,
+        "upper": 0.1
+      },
+      {
+        "count": 2179,
+        "lower": 0.1,
+        "observed": 0.15190454336851766,
+        "predicted": 0.14584489407755868,
+        "upper": 0.2
+      },
+      {
+        "count": 737,
+        "lower": 0.2,
+        "observed": 0.22523744911804613,
+        "predicted": 0.24390734201529568,
+        "upper": 0.3
+      },
+      {
+        "count": 382,
+        "lower": 0.3,
+        "observed": 0.32722513089005234,
+        "predicted": 0.3515400188264483,
+        "upper": 0.4
+      },
+      {
+        "count": 219,
+        "lower": 0.4,
+        "observed": 0.5068493150684932,
+        "predicted": 0.4454176496467629,
+        "upper": 0.5
+      },
+      {
+        "count": 137,
+        "lower": 0.5,
+        "observed": 0.5401459854014599,
+        "predicted": 0.5469671987559612,
+        "upper": 0.6
+      },
+      {
+        "count": 277,
+        "lower": 0.6,
+        "observed": 0.631768953068592,
+        "predicted": 0.6556910531340284,
+        "upper": 0.7
+      },
+      {
+        "count": 257,
+        "lower": 0.7,
+        "observed": 0.7470817120622568,
+        "predicted": 0.7468638288312645,
+        "upper": 0.8
+      },
+      {
+        "count": 39,
+        "lower": 0.8,
+        "observed": 0.8974358974358975,
+        "predicted": 0.8271759782055655,
+        "upper": 0.9
+      }
+    ],
+    "confusion_matrix_at_0_5": [
+      [
+        4439,
+        234
+      ],
+      [
+        851,
+        476
+      ]
+    ],
+    "default_rate": 0.22116666666666668,
+    "log_loss": 0.4278827576531153,
+    "roc_auc": 0.780918409094171,
+    "rows": 6000
+  },
+  "validation_design": "Disjoint stratified customer splits: 60% train, 20% validation, 20% test. Not temporal validation.",
+  "versions": {
+    "numpy": "2.5.3",
+    "pandas": "3.1.2",
+    "python": "3.13.7",
+    "sklearn": "1.9.1"
+  },
+  "split_counts": {
+    "test": 6000,
+    "train": 18000,
+    "validation": 6000
+  }
+}

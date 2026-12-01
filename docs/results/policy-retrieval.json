@@ -1,0 +1,39 @@
+{
+  "created_at": "2026-12-01T04:29:15.653185+00:00",
+  "embedding": "all-MiniLM-L6-v2-onnx:913d7300ceae3b2dbc2c50d1de4baacab4be7b9380491c27fab7418616a16ec3",
+  "generation": "runbooks-dc20fcc2911e48149f2642fe624a8c13",
+  "questions": 42,
+  "modes": {
+    "bm25": {
+      "answerable": 36,
+      "unanswerable": 6,
+      "recall_at_3": 0.8333333333333334,
+      "mrr": 0.8148148148148148,
+      "answerable_refusal_rate": 0.1388888888888889,
+      "unanswerable_refusal_rate": 1.0,
+      "quote_support_rate": 1.0,
+      "mean_latency_ms": 9.519285714285715
+    },
+    "vector": {
+      "answerable": 36,
+      "unanswerable": 6,
+      "recall_at_3": 0.75,
+      "mrr": 0.75,
+      "answerable_refusal_rate": 0.25,
+      "unanswerable_refusal_rate": 1.0,
+      "quote_support_rate": 1.0,
+      "mean_latency_ms": 336.4752380952381
+    },
+    "hybrid": {
+      "answerable": 36,
+      "unanswerable": 6,
+      "recall_at_3": 0.8611111111111112,
+      "mrr": 0.8425925925925926,
+      "answerable_refusal_rate": 0.1111111111111111,
+      "unanswerable_refusal_rate": 1.0,
+      "quote_support_rate": 1.0,
+      "mean_latency_ms": 385.1383333333333
+    }
+  },
+  "note": "A small hand-authored regression set. Quote support checks exact source text, not semantic answer correctness."
+}

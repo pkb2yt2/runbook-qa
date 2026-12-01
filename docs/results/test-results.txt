@@ -1,0 +1,31 @@
+........................................................................ [ 77%]
+.....................                                                    [100%]
+=============================== tests coverage ================================
+_______________ coverage: platform win32, python 3.13.7-final-0 _______________
+
+Name                                Stmts   Miss  Cover   Missing
+-----------------------------------------------------------------
+src\runbook_qa\__init__.py              1      0   100%
+src\runbook_qa\analyst.py             195     18    91%   36, 80, 101, 124, 153-154, 176-177, 197-198, 218-219, 245-247, 253, 256-257
+src\runbook_qa\api.py                  46      0   100%
+src\runbook_qa\ask.py                  73     10    86%   55-56, 69, 78, 82, 117-118, 120, 124-125
+src\runbook_qa\chunk.py                83      4    95%   38, 40, 48, 96
+src\runbook_qa\cli.py                 149     38    74%   85-87, 112-114, 117, 119-131, 162-192
+src\runbook_qa\credit\__init__.py       0      0   100%
+src\runbook_qa\credit\data.py         171     15    91%   27, 36, 39-40, 48, 67, 70, 78, 80, 89, 94, 101, 165-166, 214
+src\runbook_qa\credit\demo.py          28      1    96%   11
+src\runbook_qa\credit\features.py       4      0   100%
+src\runbook_qa\credit\metrics.py       38      3    92%   18, 20, 64
+src\runbook_qa\credit\model.py        137     13    91%   50, 52, 55, 170, 173, 178, 180, 185, 189-190, 200, 205-206
+src\runbook_qa\credit\tracking.py      27      3    89%   46-48
+src\runbook_qa\credit\uci.py           72     38    47%   31, 55-56, 71-91, 95-109
+src\runbook_qa\embed.py                53     16    70%   29-31, 37-38, 45, 48, 52-60, 97
+src\runbook_qa\evaluation.py           33      2    94%   11, 73
+src\runbook_qa\index.py               259     29    89%   70, 84, 94, 98, 101, 126, 151, 154, 194, 214, 242, 245, 263-264, 280-281, 286, 290, 297-298, 303-304, 310, 328, 333, 346, 355-356, 380
+src\runbook_qa\policies.py             10      0   100%
+src\runbook_qa\policy_catalog.py       62      9    85%   16, 23, 26, 28, 31, 38, 40, 49, 51
+-----------------------------------------------------------------
+TOTAL                                1441    199    86%
+Coverage XML written to file data/reports/coverage.xml
+Coverage JSON written to file data/reports/coverage.json
+93 passed in 102.87s (0:01:42)
